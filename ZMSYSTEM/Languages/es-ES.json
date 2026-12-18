@@ -1,9 +1,9 @@
-﻿{
+{
   "meta": {
     "code": "es-ES",
     "name": "Spanish",
     "nativeName": "Español",
-    "version": "3.2.1.5",
+    "version": "3.2.1.7",
     "fontFamily": "Segoe UI",
     "fontScale": 0.92,
     "aliases": [
@@ -4178,6 +4178,37 @@
     "马达参数": "Parámetros motor",
     "高度=": "Altura=",
     "默认速度回零失败 方法:LookForOrigin 异常描述:": "Error origen vel. defecto Método: LookForOrigin Error:",
-    "鼠标双击显示版本日志": "Doble clic para ver registro versión"
+    "鼠标双击显示版本日志": "Doble clic para ver registro versión",
+    "重试": "Reintentar",
+    "中止": "Anular",
+    "忽略": "Omitir",
+    "MessageBox|确定": "Aceptar",
+    "MessageBox|取消": "Cancelar",
+    "MessageBox|是": "Sí",
+    "MessageBox|否": "No",
+    "MessageBox|重试": "Reintentar",
+    "MessageBox|中止": "Anular",
+    "MessageBox|忽略": "Omitir",
+    "入料轨道出口1感应状态 io: {0}": "Sensor 1 de salida del transportador de entrada (IO): {0}",
+    "连续入料第二块产品 入料产品记忆状态{0}": "Alimentación continua, placa 2, Estado de alimentación guardado: {0}",
+    "第一块产品开始入料": "Alimentando placa 1",
+    "第一块产品入料完成": "Placa 1 alimentada",
+    "第二块产品开始入料": "Alimentando placa 2",
+    "第二块产品入料完成": "Placa 2 alimentada",
+    "第一块产品入料完成 入料产品记忆状态{0}": "Placa 1 alimentada, Estado de alimentación guardado: {0}",
+    "阻挡气缸:io {0},value {1}": "Cilindro de tope: IO {0}, valor {1}",
+    "-->[{0}] Mark行组号越界(Row:{1}, Group:{2})，已忽略": "-->[{0}] Grupo de marcas fuera de rango (fila: {1}, Grupo: {2}), omitido",
+    "-->[{0}] 检测到异常重复/嵌套Mark行(Row:{1}, 目标组:{2}, 当前组:{3})，已忽略以防坐标错位": "-->[{0}] Fila de marcas duplicada o anidada omitida para evitar desalineación (fila: {1}, grupo objetivo: {2}, grupo actual: {3})",
+    "-->[{0}] Mark组号越界: mi={1}": "-->[{0}] Grupo de marcas fuera de rango: mi={1}",
+    "成功": "Correcto",
+    "偏差超限": "Desviación excesiva",
+    "-->[{0}][组{1}] 标靶测试 Mark{2}{3} | 当前坐标(X:{4:F3}, Y:{5:F3}) | 原始坐标(X:{6:F3}, Y:{7:F3}) | 对比差值(ΔX:{8:+0.000;-0.000;0.000}, ΔY:{9:+0.000;-0.000;0.000}, 距离:{10:F3}mm, 上限:{11:F3}mm)": "-->[{0}][Grupo {1}] Prueba de marca Mark{2}: {3} | actual (X:{4:F3}, Y:{5:F3}) | original (X:{6:F3}, Y:{7:F3}) | diferencia (ΔX:{8:+0.000;-0.000;0.000}, ΔY:{9:+0.000;-0.000;0.000}, distancia:{10:F3}mm, límite:{11:F3}mm)",
+    "-->[{0}] 防呆标靶测试{1} | 当前坐标(X:{2:F3}, Y:{3:F3}) | 原始坐标(X:{4:F3}, Y:{5:F3}) | 对比差值(ΔX:{6:+0.000;-0.000;0.000}, ΔY:{7:+0.000;-0.000;0.000}, 距离:{8:F3}mm, 上限:{9:F3}mm)": "-->[{0}] Prueba de marca a prueba de errores: {1} | actual (X:{2:F3}, Y:{3:F3}) | original (X:{4:F3}, Y:{5:F3}) | diferencia (ΔX:{6:+0.000;-0.000;0.000}, ΔY:{7:+0.000;-0.000;0.000}, distancia:{8:F3}mm, límite:{9:F3}mm)",
+    "左平台等待右平台Mark识别释放超时(30s)": "Plataforma izquierda agotó el tiempo de espera de liberación del reconocimiento de marcas por Plataforma derecha (30 s)",
+    "右平台等待左平台Mark识别释放超时(30s)": "Plataforma derecha agotó el tiempo de espera de liberación del reconocimiento de marcas por Plataforma izquierda (30 s)",
+    "-->[断刀检测-起点] 主轴{0}, Z轴{1}, 目标={2:F3}, 实测={3:F3}, IO={4}, broken={5}": "-->[Control de rotura - inicio] Husillo {0}, Z{1}, objetivo={2:F3}, real={3:F3}, IO={4}, rotura={5}",
+    "-->[断刀检测-终点] 主轴{0}, Z轴{1}, 目标={2:F3}, 实测={3:F3}, IO={4}, broken={5}": "-->[Control de rotura - fin] Husillo {0}, Z{1}, objetivo={2:F3}, real={3:F3}, IO={4}, rotura={5}",
+    "-->[滑刀检测-首测] 主轴{0}, Z轴{1}, 目标={2:F3}, 实测={3:F3}, IO={4}, broken={5}": "-->[Control de deslizamiento de herramienta - inicial] Husillo {0}, Z{1}, objetivo={2:F3}, real={3:F3}, IO={4}, rotura={5}",
+    "-->[滑刀检测-复测] 主轴{0}, Z轴{1}, 目标={2:F3}, 实测={3:F3}, IO={4}, broken={5}": "-->[Control de deslizamiento de herramienta - repetición] Husillo {0}, Z{1}, objetivo={2:F3}, real={3:F3}, IO={4}, rotura={5}"
   }
 }

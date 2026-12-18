@@ -1699,16 +1699,16 @@ namespace Seprays.Cutting.Task
                             int parsedGroupIndex = parsedGroupNum - 1;
                             if (_sysLRParam.BaseMarkPoint1 == null || parsedGroupIndex < 0 || parsedGroupIndex >= _sysLRParam.BaseMarkPoint1.Length)
                             {
-                                RecvEvent(string.Format("-->[{0}] Mark行组号越界(Row:{1}, Group:{2})，已忽略",
-                                    _platform.PlatName == 1 ? "左平台" : "右平台", PathIndex + 1, parsedGroupNum), (int)EventType.INFO_LOG);
+                                RecvEvent(Lang.F("-->[{0}] Mark行组号越界(Row:{1}, Group:{2})，已忽略",
+                                    Lang.T(_platform.PlatName == 1 ? "左平台" : "右平台"), PathIndex + 1, parsedGroupNum), (int)EventType.INFO_LOG);
                                 continue;
                             }
                             if (parsedGroupIndex == MI || (!hasCutStrokeSinceLastMark && completedMarkGroups.Contains(parsedGroupIndex)))
                             {
                                 if (PathIndex > 0 && !hasCutStrokeSinceLastMark)
                                 {
-                                    RecvEvent(string.Format("-->[{0}] 检测到异常重复/嵌套Mark行(Row:{1}, 目标组:{2}, 当前组:{3})，已忽略以防坐标错位",
-                                        _platform.PlatName == 1 ? "左平台" : "右平台", PathIndex + 1, parsedGroupIndex + 1, MI + 1), (int)EventType.INFO_LOG);
+                                    RecvEvent(Lang.F("-->[{0}] 检测到异常重复/嵌套Mark行(Row:{1}, 目标组:{2}, 当前组:{3})，已忽略以防坐标错位",
+                                        Lang.T(_platform.PlatName == 1 ? "左平台" : "右平台"), PathIndex + 1, parsedGroupIndex + 1, MI + 1), (int)EventType.INFO_LOG);
                                 }
                                 continue;
                             }
@@ -2191,8 +2191,8 @@ namespace Seprays.Cutting.Task
                             int parsedGroupIndex = parsedGroupNum - 1;
                             if (_sysLRParam.BaseMarkPoint1 == null || parsedGroupIndex < 0 || parsedGroupIndex >= _sysLRParam.BaseMarkPoint1.Length)
                             {
-                                RecvEvent(string.Format("-->[{0}] Mark行组号越界(Row:{1}, Group:{2})，已忽略",
-                                    _platform.PlatName == 1 ? "左平台" : "右平台", PathIndex + 1, parsedGroupNum), (int)EventType.INFO_LOG);
+                                RecvEvent(Lang.F("-->[{0}] Mark行组号越界(Row:{1}, Group:{2})，已忽略",
+                                    Lang.T(_platform.PlatName == 1 ? "左平台" : "右平台"), PathIndex + 1, parsedGroupNum), (int)EventType.INFO_LOG);
                                 continue;
                             }
                             if (_sysLRParam.MuchMark || _sysLRParam.Workpiece > 1)
@@ -2205,8 +2205,8 @@ namespace Seprays.Cutting.Task
                             }
                             if (!hasCutStrokeSinceLastMark && (parsedGroupIndex == MI || completedMarkGroups.Contains(parsedGroupIndex)))
                             {
-                                RecvEvent(string.Format("-->[{0}] 检测到异常重复/嵌套Mark行(Row:{1}, 目标组:{2}, 当前组:{3})，已忽略以防坐标错位",
-                                    _platform.PlatName == 1 ? "左平台" : "右平台", PathIndex + 1, parsedGroupIndex + 1, MI + 1), (int)EventType.INFO_LOG);
+                                RecvEvent(Lang.F("-->[{0}] 检测到异常重复/嵌套Mark行(Row:{1}, 目标组:{2}, 当前组:{3})，已忽略以防坐标错位",
+                                    Lang.T(_platform.PlatName == 1 ? "左平台" : "右平台"), PathIndex + 1, parsedGroupIndex + 1, MI + 1), (int)EventType.INFO_LOG);
                                 continue;
                             }
 
@@ -6975,7 +6975,7 @@ namespace Seprays.Cutting.Task
             ret = CutterCheckStable(ref broken, ref ioState, ref err);
             if (!ret) { MyLog.ErrLog(" ERR:" + err); return false; }
             _motion.GetPosition(nAxis, ref actualZ, ref err);
-            RecvEvent($"-->[断刀检测-起点] 主轴{spIndex}, Z轴{nAxis}, 目标={startTarget:F3}, 实测={actualZ:F3}, IO={ioState}, broken={broken}", (int)EventType.INFO_LOG);
+            RecvEvent(Lang.F("-->[断刀检测-起点] 主轴{0}, Z轴{1}, 目标={2:F3}, 实测={3:F3}, IO={4}, broken={5}", spIndex, nAxis, startTarget, actualZ, ioState, broken), (int)EventType.INFO_LOG);
             if (broken)
             {
                 err = (int)SystemErr.Err_Cutter_Check_Failed;
@@ -6991,7 +6991,7 @@ namespace Seprays.Cutting.Task
             if (!ret) { MyLog.ErrLog(" ERR:" + err); return false; }
             _motion.GetPosition(nAxis, ref actualZ, ref err);
             float endTarget = (spIndex == 2) ? _systemParam.CutterTestHeightZ2 : _systemParam.CutterTestHeightZ;
-            RecvEvent($"-->[断刀检测-终点] 主轴{spIndex}, Z轴{nAxis}, 目标={endTarget:F3}, 实测={actualZ:F3}, IO={ioState}, broken={broken}", (int)EventType.INFO_LOG);
+            RecvEvent(Lang.F("-->[断刀检测-终点] 主轴{0}, Z轴{1}, 目标={2:F3}, 实测={3:F3}, IO={4}, broken={5}", spIndex, nAxis, endTarget, actualZ, ioState, broken), (int)EventType.INFO_LOG);
             if (broken)
             {
                 err = (int)SystemErr.Err_Cutter_Check_Failed;
@@ -7007,7 +7007,7 @@ namespace Seprays.Cutting.Task
             if (!ret) { MyLog.ErrLog(" ERR:" + err); return false; }
             _motion.GetPosition(nAxis, ref actualZ, ref err);
             float slipTarget = endTarget - 2f;
-            RecvEvent($"-->[滑刀检测-首测] 主轴{spIndex}, Z轴{nAxis}, 目标={slipTarget:F3}, 实测={actualZ:F3}, IO={ioState}, broken={broken}", (int)EventType.INFO_LOG);
+            RecvEvent(Lang.F("-->[滑刀检测-首测] 主轴{0}, Z轴{1}, 目标={2:F3}, 实测={3:F3}, IO={4}, broken={5}", spIndex, nAxis, slipTarget, actualZ, ioState, broken), (int)EventType.INFO_LOG);
             if (!broken)
             {
                 // 二次稳定确认，排除传感器瞬间抖动/残留粉尘干扰
@@ -7015,7 +7015,7 @@ namespace Seprays.Cutting.Task
                 ret = CutterCheckStable(ref broken, ref ioState, ref err);
                 if (!ret) { MyLog.ErrLog(" ERR:" + err); return false; }
                 _motion.GetPosition(nAxis, ref actualZ, ref err);
-                RecvEvent($"-->[滑刀检测-复测] 主轴{spIndex}, Z轴{nAxis}, 目标={slipTarget:F3}, 实测={actualZ:F3}, IO={ioState}, broken={broken}", (int)EventType.INFO_LOG);
+                RecvEvent(Lang.F("-->[滑刀检测-复测] 主轴{0}, Z轴{1}, 目标={2:F3}, 实测={3:F3}, IO={4}, broken={5}", spIndex, nAxis, slipTarget, actualZ, ioState, broken), (int)EventType.INFO_LOG);
                 if (!broken)
                 {
                     err = (int)SystemErr.Err_Cutter_LenghtCheck_Failed;

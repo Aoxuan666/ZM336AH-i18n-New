@@ -1,8 +1,8 @@
 ﻿param(
     [string]$Message = "",
-    [string]$SourceDir = "d:\余亚超\ZM336AH",
-    [string]$MirrorDir = "C:\Users\admin\.gemini\zm336ah_gh_sync",
-    [string]$RepoUrl = "https://github.com/daizhanyuxiaoyu-png/ZM336AH.git",
+    [string]$SourceDir = (Split-Path -Parent $PSScriptRoot),
+    [string]$MirrorDir = (Join-Path $env:LOCALAPPDATA "ZM336AH-i18n-New\sync"),
+    [string]$RepoUrl = "https://github.com/Aoxuan666/ZM336AH-i18n-New.git",
     [string]$Branch = "main",
     [switch]$DryRun
 )

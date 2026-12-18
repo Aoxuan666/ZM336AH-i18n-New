@@ -1,9 +1,9 @@
-﻿{
+{
   "meta": {
     "code": "de-DE",
     "name": "German",
     "nativeName": "Deutsch",
-    "version": "3.2.1.5",
+    "version": "3.2.1.7",
     "fontFamily": "Segoe UI",
     "fontScale": 0.9,
     "aliases": [
@@ -4178,6 +4178,37 @@
     "马达参数": "Motorparameter",
     "高度=": "Höhe=",
     "默认速度回零失败 方法:LookForOrigin 异常描述:": "Referenzfahrt mit Standardgeschw. fehlgeschl. Methode: LookForOrigin Fehler:",
-    "鼠标双击显示版本日志": "Doppelklick für Versionsprotokoll"
+    "鼠标双击显示版本日志": "Doppelklick für Versionsprotokoll",
+    "重试": "Wiederholen",
+    "中止": "Abbrechen",
+    "忽略": "Ignorieren",
+    "MessageBox|确定": "OK",
+    "MessageBox|取消": "Abbrechen",
+    "MessageBox|是": "Ja",
+    "MessageBox|否": "Nein",
+    "MessageBox|重试": "Wiederholen",
+    "MessageBox|中止": "Abbrechen",
+    "MessageBox|忽略": "Ignorieren",
+    "入料轨道出口1感应状态 io: {0}": "Sensor 1 am Auslauf des Einlaufbands (IO): {0}",
+    "连续入料第二块产品 入料产品记忆状态{0}": "Kontinuierlicher Einlauf, Platine 2, Gespeicherter Einlaufstatus: {0}",
+    "第一块产品开始入料": "Platine 1 wird zugeführt",
+    "第一块产品入料完成": "Platine 1 zugeführt",
+    "第二块产品开始入料": "Platine 2 wird zugeführt",
+    "第二块产品入料完成": "Platine 2 zugeführt",
+    "第一块产品入料完成 入料产品记忆状态{0}": "Platine 1 zugeführt, Gespeicherter Einlaufstatus: {0}",
+    "阻挡气缸:io {0},value {1}": "Stoppzylinder: IO {0}, Wert {1}",
+    "-->[{0}] Mark行组号越界(Row:{1}, Group:{2})，已忽略": "-->[{0}] Mark-Gruppe außerhalb des Bereichs (Zeile: {1}, Gruppe: {2}), ignoriert",
+    "-->[{0}] 检测到异常重复/嵌套Mark行(Row:{1}, 目标组:{2}, 当前组:{3})，已忽略以防坐标错位": "-->[{0}] Doppelte oder verschachtelte Mark-Zeile zur Vermeidung von Positionsfehlern ignoriert (Zeile: {1}, Zielgruppe: {2}, aktuelle Gruppe: {3})",
+    "-->[{0}] Mark组号越界: mi={1}": "-->[{0}] Mark-Gruppe außerhalb des Bereichs: mi={1}",
+    "成功": "Bestanden",
+    "偏差超限": "Abweichung zu groß",
+    "-->[{0}][组{1}] 标靶测试 Mark{2}{3} | 当前坐标(X:{4:F3}, Y:{5:F3}) | 原始坐标(X:{6:F3}, Y:{7:F3}) | 对比差值(ΔX:{8:+0.000;-0.000;0.000}, ΔY:{9:+0.000;-0.000;0.000}, 距离:{10:F3}mm, 上限:{11:F3}mm)": "-->[{0}][Gruppe {1}] Markentest Mark{2}: {3} | aktuell (X:{4:F3}, Y:{5:F3}) | ursprünglich (X:{6:F3}, Y:{7:F3}) | Differenz (ΔX:{8:+0.000;-0.000;0.000}, ΔY:{9:+0.000;-0.000;0.000}, Abstand:{10:F3}mm, Grenzwert:{11:F3}mm)",
+    "-->[{0}] 防呆标靶测试{1} | 当前坐标(X:{2:F3}, Y:{3:F3}) | 原始坐标(X:{4:F3}, Y:{5:F3}) | 对比差值(ΔX:{6:+0.000;-0.000;0.000}, ΔY:{7:+0.000;-0.000;0.000}, 距离:{8:F3}mm, 上限:{9:F3}mm)": "-->[{0}] Verwechslungsschutz-Markentest: {1} | aktuell (X:{2:F3}, Y:{3:F3}) | ursprünglich (X:{4:F3}, Y:{5:F3}) | Differenz (ΔX:{6:+0.000;-0.000;0.000}, ΔY:{7:+0.000;-0.000;0.000}, Abstand:{8:F3}mm, Grenzwert:{9:F3}mm)",
+    "左平台等待右平台Mark识别释放超时(30s)": "Linker Tisch wartet zu lange auf Freigabe der Mark-Erkennung durch Rechter Tisch (30 s)",
+    "右平台等待左平台Mark识别释放超时(30s)": "Rechter Tisch wartet zu lange auf Freigabe der Mark-Erkennung durch Linker Tisch (30 s)",
+    "-->[断刀检测-起点] 主轴{0}, Z轴{1}, 目标={2:F3}, 实测={3:F3}, IO={4}, broken={5}": "-->[Bruchprüfung - Start] Spindel {0}, Z{1}, Soll={2:F3}, Ist={3:F3}, IO={4}, Bruch={5}",
+    "-->[断刀检测-终点] 主轴{0}, Z轴{1}, 目标={2:F3}, 实测={3:F3}, IO={4}, broken={5}": "-->[Bruchprüfung - Ende] Spindel {0}, Z{1}, Soll={2:F3}, Ist={3:F3}, IO={4}, Bruch={5}",
+    "-->[滑刀检测-首测] 主轴{0}, Z轴{1}, 目标={2:F3}, 实测={3:F3}, IO={4}, broken={5}": "-->[Werkzeugschlupfprüfung - Erstprüfung] Spindel {0}, Z{1}, Soll={2:F3}, Ist={3:F3}, IO={4}, Bruch={5}",
+    "-->[滑刀检测-复测] 主轴{0}, Z轴{1}, 目标={2:F3}, 实测={3:F3}, IO={4}, broken={5}": "-->[Werkzeugschlupfprüfung - Nachprüfung] Spindel {0}, Z{1}, Soll={2:F3}, Ist={3:F3}, IO={4}, Bruch={5}"
   }
 }

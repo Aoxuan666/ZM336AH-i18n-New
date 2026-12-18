@@ -1,9 +1,9 @@
-﻿{
+{
   "meta": {
     "code": "fr-FR",
     "name": "French",
     "nativeName": "Français",
-    "version": "3.2.1.5",
+    "version": "3.2.1.7",
     "fontFamily": "Segoe UI",
     "fontScale": 0.9,
     "aliases": [
@@ -4178,6 +4178,37 @@
     "马达参数": "Paramètres moteur",
     "高度=": "Hauteur=",
     "默认速度回零失败 方法:LookForOrigin 异常描述:": "Échec Origine vitesse par défaut Méthode : LookForOrigin Détails :",
-    "鼠标双击显示版本日志": "Double-clic pour journal versions"
+    "鼠标双击显示版本日志": "Double-clic pour journal versions",
+    "重试": "Réessayer",
+    "中止": "Abandonner",
+    "忽略": "Ignorer",
+    "MessageBox|确定": "OK",
+    "MessageBox|取消": "Annuler",
+    "MessageBox|是": "Oui",
+    "MessageBox|否": "Non",
+    "MessageBox|重试": "Réessayer",
+    "MessageBox|中止": "Abandonner",
+    "MessageBox|忽略": "Ignorer",
+    "入料轨道出口1感应状态 io: {0}": "Capteur 1 en sortie du convoyeur d’entrée (IO): {0}",
+    "连续入料第二块产品 入料产品记忆状态{0}": "Alimentation continue, carte 2, État d’alimentation mémorisé: {0}",
+    "第一块产品开始入料": "Alimentation de la carte 1",
+    "第一块产品入料完成": "Carte 1 introduite",
+    "第二块产品开始入料": "Alimentation de la carte 2",
+    "第二块产品入料完成": "Carte 2 introduite",
+    "第一块产品入料完成 入料产品记忆状态{0}": "Carte 1 introduite, État d’alimentation mémorisé: {0}",
+    "阻挡气缸:io {0},value {1}": "Vérin de butée: IO {0}, valeur {1}",
+    "-->[{0}] Mark行组号越界(Row:{1}, Group:{2})，已忽略": "-->[{0}] Groupe de repères hors plage (ligne: {1}, Groupe: {2}), ignoré",
+    "-->[{0}] 检测到异常重复/嵌套Mark行(Row:{1}, 目标组:{2}, 当前组:{3})，已忽略以防坐标错位": "-->[{0}] Ligne de repères en double ou imbriquée ignorée pour éviter un décalage (ligne: {1}, groupe cible: {2}, groupe actuel: {3})",
+    "-->[{0}] Mark组号越界: mi={1}": "-->[{0}] Groupe de repères hors plage: mi={1}",
+    "成功": "Réussi",
+    "偏差超限": "Écart excessif",
+    "-->[{0}][组{1}] 标靶测试 Mark{2}{3} | 当前坐标(X:{4:F3}, Y:{5:F3}) | 原始坐标(X:{6:F3}, Y:{7:F3}) | 对比差值(ΔX:{8:+0.000;-0.000;0.000}, ΔY:{9:+0.000;-0.000;0.000}, 距离:{10:F3}mm, 上限:{11:F3}mm)": "-->[{0}][Groupe {1}] Test de repère Mark{2}: {3} | actuel (X:{4:F3}, Y:{5:F3}) | initial (X:{6:F3}, Y:{7:F3}) | écart (ΔX:{8:+0.000;-0.000;0.000}, ΔY:{9:+0.000;-0.000;0.000}, distance:{10:F3}mm, limite:{11:F3}mm)",
+    "-->[{0}] 防呆标靶测试{1} | 当前坐标(X:{2:F3}, Y:{3:F3}) | 原始坐标(X:{4:F3}, Y:{5:F3}) | 对比差值(ΔX:{6:+0.000;-0.000;0.000}, ΔY:{7:+0.000;-0.000;0.000}, 距离:{8:F3}mm, 上限:{9:F3}mm)": "-->[{0}] Test du repère de détrompage: {1} | actuel (X:{2:F3}, Y:{3:F3}) | initial (X:{4:F3}, Y:{5:F3}) | écart (ΔX:{6:+0.000;-0.000;0.000}, ΔY:{7:+0.000;-0.000;0.000}, distance:{8:F3}mm, limite:{9:F3}mm)",
+    "左平台等待右平台Mark识别释放超时(30s)": "Plateau gauche attend depuis trop longtemps que Plateau droit libère la reconnaissance des repères (30 s)",
+    "右平台等待左平台Mark识别释放超时(30s)": "Plateau droit attend depuis trop longtemps que Plateau gauche libère la reconnaissance des repères (30 s)",
+    "-->[断刀检测-起点] 主轴{0}, Z轴{1}, 目标={2:F3}, 实测={3:F3}, IO={4}, broken={5}": "-->[Contrôle de casse - début] Broche {0}, Z{1}, cible={2:F3}, mesure={3:F3}, IO={4}, casse={5}",
+    "-->[断刀检测-终点] 主轴{0}, Z轴{1}, 目标={2:F3}, 实测={3:F3}, IO={4}, broken={5}": "-->[Contrôle de casse - fin] Broche {0}, Z{1}, cible={2:F3}, mesure={3:F3}, IO={4}, casse={5}",
+    "-->[滑刀检测-首测] 主轴{0}, Z轴{1}, 目标={2:F3}, 实测={3:F3}, IO={4}, broken={5}": "-->[Contrôle de glissement de l’outil - initial] Broche {0}, Z{1}, cible={2:F3}, mesure={3:F3}, IO={4}, casse={5}",
+    "-->[滑刀检测-复测] 主轴{0}, Z轴{1}, 目标={2:F3}, 实测={3:F3}, IO={4}, broken={5}": "-->[Contrôle de glissement de l’outil - nouveau contrôle] Broche {0}, Z{1}, cible={2:F3}, mesure={3:F3}, IO={4}, casse={5}"
   }
 }

@@ -1,9 +1,9 @@
-﻿{
+{
   "meta": {
     "code": "pl-PL",
     "name": "Polish",
     "nativeName": "Polski",
-    "version": "3.2.1.5",
+    "version": "3.2.1.7",
     "fontFamily": "Segoe UI",
     "fontScale": 0.9,
     "aliases": [
@@ -4178,6 +4178,37 @@
     "马达参数": "Parametry silnika",
     "高度=": "Wysokość=",
     "默认速度回零失败 方法:LookForOrigin 异常描述:": "Błąd bazowania z domyślną prędkością Metoda: LookForOrigin Opis:",
-    "鼠标双击显示版本日志": "Kliknij dwukrotnie, aby wyświetlić dziennik wersji"
+    "鼠标双击显示版本日志": "Kliknij dwukrotnie, aby wyświetlić dziennik wersji",
+    "重试": "Ponów próbę",
+    "中止": "Przerwij",
+    "忽略": "Ignoruj",
+    "MessageBox|确定": "OK",
+    "MessageBox|取消": "Anuluj",
+    "MessageBox|是": "Tak",
+    "MessageBox|否": "Nie",
+    "MessageBox|重试": "Ponów próbę",
+    "MessageBox|中止": "Przerwij",
+    "MessageBox|忽略": "Ignoruj",
+    "入料轨道出口1感应状态 io: {0}": "Czujnik 1 na wyjściu przenośnika wejściowego (IO): {0}",
+    "连续入料第二块产品 入料产品记忆状态{0}": "Podawanie ciągłe, płytka 2, Zapamiętany stan podawania: {0}",
+    "第一块产品开始入料": "Podawanie płytki 1",
+    "第一块产品入料完成": "Płytka 1 podana",
+    "第二块产品开始入料": "Podawanie płytki 2",
+    "第二块产品入料完成": "Płytka 2 podana",
+    "第一块产品入料完成 入料产品记忆状态{0}": "Płytka 1 podana, Zapamiętany stan podawania: {0}",
+    "阻挡气缸:io {0},value {1}": "Siłownik blokady: IO {0}, wartość {1}",
+    "-->[{0}] Mark行组号越界(Row:{1}, Group:{2})，已忽略": "-->[{0}] Grupa znaczników poza zakresem (wiersz: {1}, Grupa: {2}), pominięto",
+    "-->[{0}] 检测到异常重复/嵌套Mark行(Row:{1}, 目标组:{2}, 当前组:{3})，已忽略以防坐标错位": "-->[{0}] Pominięto powtórzony lub zagnieżdżony wiersz znaczników, aby zapobiec przesunięciu (wiersz: {1}, grupa docelowa: {2}, bieżąca grupa: {3})",
+    "-->[{0}] Mark组号越界: mi={1}": "-->[{0}] Grupa znaczników poza zakresem: mi={1}",
+    "成功": "Sukces",
+    "偏差超限": "Przekroczono limit odchylenia",
+    "-->[{0}][组{1}] 标靶测试 Mark{2}{3} | 当前坐标(X:{4:F3}, Y:{5:F3}) | 原始坐标(X:{6:F3}, Y:{7:F3}) | 对比差值(ΔX:{8:+0.000;-0.000;0.000}, ΔY:{9:+0.000;-0.000;0.000}, 距离:{10:F3}mm, 上限:{11:F3}mm)": "-->[{0}][Grupa {1}] Test znacznika Mark{2}: {3} | bieżące (X:{4:F3}, Y:{5:F3}) | pierwotne (X:{6:F3}, Y:{7:F3}) | różnica (ΔX:{8:+0.000;-0.000;0.000}, ΔY:{9:+0.000;-0.000;0.000}, odległość:{10:F3}mm, limit:{11:F3}mm)",
+    "-->[{0}] 防呆标靶测试{1} | 当前坐标(X:{2:F3}, Y:{3:F3}) | 原始坐标(X:{4:F3}, Y:{5:F3}) | 对比差值(ΔX:{6:+0.000;-0.000;0.000}, ΔY:{7:+0.000;-0.000;0.000}, 距离:{8:F3}mm, 上限:{9:F3}mm)": "-->[{0}] Test znacznika zabezpieczającego: {1} | bieżące (X:{2:F3}, Y:{3:F3}) | pierwotne (X:{4:F3}, Y:{5:F3}) | różnica (ΔX:{6:+0.000;-0.000;0.000}, ΔY:{7:+0.000;-0.000;0.000}, odległość:{8:F3}mm, limit:{9:F3}mm)",
+    "左平台等待右平台Mark识别释放超时(30s)": "Lewy stół przekracza czas oczekiwania na zwolnienie rozpoznawania znaczników przez Prawy stół (30 s)",
+    "右平台等待左平台Mark识别释放超时(30s)": "Prawy stół przekracza czas oczekiwania na zwolnienie rozpoznawania znaczników przez Lewy stół (30 s)",
+    "-->[断刀检测-起点] 主轴{0}, Z轴{1}, 目标={2:F3}, 实测={3:F3}, IO={4}, broken={5}": "-->[Kontrola złamania - początek] Wrzeciono {0}, Z{1}, cel={2:F3}, pomiar={3:F3}, IO={4}, złamanie={5}",
+    "-->[断刀检测-终点] 主轴{0}, Z轴{1}, 目标={2:F3}, 实测={3:F3}, IO={4}, broken={5}": "-->[Kontrola złamania - koniec] Wrzeciono {0}, Z{1}, cel={2:F3}, pomiar={3:F3}, IO={4}, złamanie={5}",
+    "-->[滑刀检测-首测] 主轴{0}, Z轴{1}, 目标={2:F3}, 实测={3:F3}, IO={4}, broken={5}": "-->[Kontrola poślizgu narzędzia - pierwsza] Wrzeciono {0}, Z{1}, cel={2:F3}, pomiar={3:F3}, IO={4}, złamanie={5}",
+    "-->[滑刀检测-复测] 主轴{0}, Z轴{1}, 目标={2:F3}, 实测={3:F3}, IO={4}, broken={5}": "-->[Kontrola poślizgu narzędzia - ponowna] Wrzeciono {0}, Z{1}, cel={2:F3}, pomiar={3:F3}, IO={4}, złamanie={5}"
   }
 }

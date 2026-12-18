@@ -506,7 +506,7 @@ namespace ZMSYSTEM.Mark
         public static bool MarkPointSearch(int plantindex, int markindex, int mi, ref string msg)
         {
             LRParam targetParam = (plantindex == 1) ? global.leftParameter : global.rightParameter;
-            string platNameStr = (plantindex == 1) ? "左平台" : "右平台";
+            string platNameStr = Lang.T(plantindex == 1 ? "左平台" : "右平台");
             if (targetParam == null)
             {
                 msg = Lang.T("Mark点寻找失败！");
@@ -517,7 +517,7 @@ namespace ZMSYSTEM.Mark
                  mi < 0 || mi >= targetParam.BaseMarkPoint1.Length || mi >= targetParam.BaseMarkPoint2.Length))
             {
                 Common.Common.WriteMessage(false, "MarkTool", "MarkPointSearch", -1,
-                    string.Format("-->[{0}] Mark组号越界: mi={1}", platNameStr, mi));
+                    Lang.F("-->[{0}] Mark组号越界: mi={1}", platNameStr, mi));
                 msg = Lang.T("Mark点寻找失败！");
                 return false;
             }
@@ -575,15 +575,15 @@ namespace ZMSYSTEM.Mark
 
                         if (markindex == 1 || markindex == 2)
                         {
-                            msg = string.Format("-->[{0}][组{1}] 标靶测试 Mark{2}{3} | 当前坐标(X:{4:F3}, Y:{5:F3}) | 原始坐标(X:{6:F3}, Y:{7:F3}) | 对比差值(ΔX:{8:+0.000;-0.000;0.000}, ΔY:{9:+0.000;-0.000;0.000}, 距离:{10:F3}mm, 上限:{11:F3}mm)",
-                                platNameStr, mi + 1, markindex, withinLimit ? "成功" : "偏差超限",
+                            msg = Lang.F("-->[{0}][组{1}] 标靶测试 Mark{2}{3} | 当前坐标(X:{4:F3}, Y:{5:F3}) | 原始坐标(X:{6:F3}, Y:{7:F3}) | 对比差值(ΔX:{8:+0.000;-0.000;0.000}, ΔY:{9:+0.000;-0.000;0.000}, 距离:{10:F3}mm, 上限:{11:F3}mm)",
+                                platNameStr, mi + 1, markindex, withinLimit ? Lang.T("成功") : Lang.T("偏差超限"),
                                 curPt.X, curPt.Y, basePt.X, basePt.Y,
                                 deltaX, deltaY, dst, global.systemParameter.MarkDeviationUpperLimit);
                         }
                         else if (markindex == 3)
                         {
-                            msg = string.Format("-->[{0}] 防呆标靶测试{1} | 当前坐标(X:{2:F3}, Y:{3:F3}) | 原始坐标(X:{4:F3}, Y:{5:F3}) | 对比差值(ΔX:{6:+0.000;-0.000;0.000}, ΔY:{7:+0.000;-0.000;0.000}, 距离:{8:F3}mm, 上限:{9:F3}mm)",
-                                platNameStr, withinLimit ? "成功" : "偏差超限",
+                            msg = Lang.F("-->[{0}] 防呆标靶测试{1} | 当前坐标(X:{2:F3}, Y:{3:F3}) | 原始坐标(X:{4:F3}, Y:{5:F3}) | 对比差值(ΔX:{6:+0.000;-0.000;0.000}, ΔY:{7:+0.000;-0.000;0.000}, 距离:{8:F3}mm, 上限:{9:F3}mm)",
+                                platNameStr, withinLimit ? Lang.T("成功") : Lang.T("偏差超限"),
                                 curPt.X, curPt.Y, basePt.X, basePt.Y,
                                 deltaX, deltaY, dst, global.systemParameter.MarkDeviationUpperLimit);
                         }

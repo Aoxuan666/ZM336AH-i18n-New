@@ -27,6 +27,7 @@ using ZMSYSTEM.MES;
 using Seprays.Core.Log;
 using EdgeAlignInspect;
 using Seprays.EdgeFound;
+using MessageBox = ZMSYSTEM.Localization.LocalizedMessageBox;
 
 namespace ZMSYSTEM.Services
 {
@@ -1217,7 +1218,7 @@ namespace ZMSYSTEM.Services
                             waitMs += 50;
                             if (waitMs >= 30000)
                             {
-                                Common.Common.WriteMessage(false, ThisFile, "RCut_RecvEvent", 0, "右平台等待左平台Mark识别释放超时(30s)");
+                                Common.Common.WriteMessage(false, ThisFile, "RCut_RecvEvent", 0, Lang.T("右平台等待左平台Mark识别释放超时(30s)"));
                                 global.RightFindMark = true;
                                 break;
                             }
@@ -1646,7 +1647,7 @@ namespace ZMSYSTEM.Services
                             waitMs += 50;
                             if (waitMs >= 30000)
                             {
-                                Common.Common.WriteMessage(false, ThisFile, "LCut_RecvEvent", 0, "左平台等待右平台Mark识别释放超时(30s)");
+                                Common.Common.WriteMessage(false, ThisFile, "LCut_RecvEvent", 0, Lang.T("左平台等待右平台Mark识别释放超时(30s)"));
                                 global.LeftFindMark = true;
                                 break;
                             }
