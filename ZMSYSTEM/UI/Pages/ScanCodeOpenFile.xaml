@@ -1,0 +1,26 @@
+﻿<Window x:Class="ZMSYSTEM.UI.Pages.ScanCodeOpenFile"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ZMSYSTEM.UI.Pages"
+        mc:Ignorable="d"
+        Title="ScanCodeOpenFile" Height="200" Width="400"
+        xmlns:lang="clr-namespace:ZMSYSTEM.Localization">
+    <Grid Margin="24,24,24,18">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="24"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Grid Grid.Row="0">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="Auto"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Label Content="{lang:Tr 治具条码}" VerticalAlignment="Center" Margin="0,0,10,0"/>
+            <TextBox Grid.Column="1" x:Name="txtFixtureCode" Height="28" VerticalContentAlignment="Center" Text=""/>
+        </Grid>
+        <Button Grid.Row="2" Content="{lang:Tr 确认}" x:Name="Btn_Save" HorizontalAlignment="Center" Height="30" MinWidth="100" Click="Btn_Save_Click"/>
+    </Grid>
+</Window>
